@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BazaarBay: online shopping</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="#top">BazaarBay</a>
+<nav><a href="#shop">Shop</a><a href="#cart">Cart</a><a href="#help">Help</a></nav></header>
+<main id="top">
+<section class="hero"><h1>Small prices, straight from the stall</h1><p>Free delivery on every order.</p><a class="btn" href="#shop">Start shopping</a></section>
+<section id="shop"><h2>Today’s deals</h2>
+<fieldset><legend>Category</legend><label><input type="radio" name="cat" id="all" checked>All</label><label><input type="radio" name="cat" id="tech">Electronics</label><label><input type="radio" name="cat" id="home">Home</label><label><input type="radio" name="cat" id="fashion">Fashion</label></fieldset>
+<div class="grid">
+<article class="p tech">
+ <div class="pic" aria-hidden="true">🎧</div>
+ <h3>Wireless earbuds</h3>
+ <p><strong>₹799</strong> <s>₹1499</s> <span>47% off</span></p>
+ <details><summary>Details</summary>Bluetooth earbuds with a charging case. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:799"><input type="checkbox" id="p0"><span></span></label>
+</article>
+<article class="p tech">
+ <div class="pic" aria-hidden="true">⌚</div>
+ <h3>Smart watch</h3>
+ <p><strong>₹1299</strong> <s>₹2999</s> <span>57% off</span></p>
+ <details><summary>Details</summary>Step counter, alarms and call alerts. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:1299"><input type="checkbox" id="p1"><span></span></label>
+</article>
+<article class="p home">
+ <div class="pic" aria-hidden="true">💡</div>
+ <h3>Desk lamp</h3>
+ <p><strong>₹549</strong> <s>₹899</s> <span>39% off</span></p>
+ <details><summary>Details</summary>LED lamp with a bendable neck. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:549"><input type="checkbox" id="p2"><span></span></label>
+</article>
+<article class="p home">
+ <div class="pic" aria-hidden="true">☕</div>
+ <h3>Ceramic mug set</h3>
+ <p><strong>₹399</strong> <s>₹650</s> <span>39% off</span></p>
+ <details><summary>Details</summary>Two 300 ml mugs. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:399"><input type="checkbox" id="p3"><span></span></label>
+</article>
+<article class="p fashion">
+ <div class="pic" aria-hidden="true">👟</div>
+ <h3>Running shoes</h3>
+ <p><strong>₹1099</strong> <s>₹1999</s> <span>45% off</span></p>
+ <details><summary>Details</summary>Light mesh upper, cushioned sole. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:1099"><input type="checkbox" id="p4"><span></span></label>
+</article>
+<article class="p fashion">
+ <div class="pic" aria-hidden="true">🎒</div>
+ <h3>Backpack</h3>
+ <p><strong>₹699</strong> <s>₹1200</s> <span>42% off</span></p>
+ <details><summary>Details</summary>Fits a 15-inch laptop. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:699"><input type="checkbox" id="p5"><span></span></label>
+</article>
+<article class="p tech">
+ <div class="pic" aria-hidden="true">⌨️</div>
+ <h3>Mechanical keyboard</h3>
+ <p><strong>₹1899</strong> <s>₹2800</s> <span>32% off</span></p>
+ <details><summary>Details</summary>Compact keyboard with tactile keys. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:1899"><input type="checkbox" id="p6"><span></span></label>
+</article>
+<article class="p home">
+ <div class="pic" aria-hidden="true">🪴</div>
+ <h3>Indoor plant pot</h3>
+ <p><strong>₹249</strong> <s>₹400</s> <span>38% off</span></p>
+ <details><summary>Details</summary>Pot with drainage tray. Delivery in 7–12 days.</details>
+ <label class="add" style="--price:249"><input type="checkbox" id="p7"><span></span></label>
+</article></div></section>
+<section id="cart"><h2>Your cart</h2>
+<p class="empty">Your cart is empty. <a href="#shop">Add a product</a></p>
+<ul><li class="l0">Wireless earbuds: ₹799</li><li class="l1">Smart watch: ₹1299</li><li class="l2">Desk lamp: ₹549</li><li class="l3">Ceramic mug set: ₹399</li><li class="l4">Running shoes: ₹1099</li><li class="l5">Backpack: ₹699</li><li class="l6">Mechanical keyboard: ₹1899</li><li class="l7">Indoor plant pot: ₹249</li></ul>
+<p class="total"></p>
+<form action="#done">
+ <label>Full name <input required></label>
+ <label>Delivery address <textarea required></textarea></label>
+ <label>PIN code <input required pattern="[0-9]{6}" inputmode="numeric" title="6 digits"></label>
+ <button class="btn">Place order (demo)</button>
+</form></section>
+<p id="done">Order placed. This is a demo, so nothing will be charged or shipped.</p>
+</main>
+<a class="bar" href="#cart"></a>
+<footer id="help"><p>Returns within 15 days. BazaarBay is a student project.</p></footer>
+</body>
+</html>
